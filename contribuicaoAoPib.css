@@ -1,0 +1,257 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #202c1a;
+    color: #fff;
+  }
+  
+  main {
+    width: 100%;
+  }
+  
+  
+  .hero {
+    position: relative; 
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('imgsContribuicaoAoPib/img1_contribuicaoaopib.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 80vh; 
+  }
+  
+  
+  .hero header {
+    position: absolute;
+    top: 0;
+    left: 0; 
+    right: 0; 
+    margin-left: auto; 
+    margin-right: auto; 
+    max-width: 112.5rem; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 1.25rem 1.25rem 0.625rem; 
+    background-color: transparent;
+    box-sizing: border-box;
+    border-bottom: 0.0625rem solid #fff; 
+  }
+  
+  .logo img {
+    height: 6.25rem; 
+  }
+  
+  nav .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  nav .menu-links a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 1.25rem;
+  }
+  
+  
+  .hero-text {
+    max-width: 112.5rem; 
+    margin: 0 auto;
+    padding: 15.625rem 1.25rem 0; 
+    box-sizing: border-box;
+    text-align: left; 
+    width: 100%;
+  }
+  
+  .hero-subtitle {
+    font-size: 2rem;  
+    color: #fff; 
+    margin-bottom: 1.25rem; 
+    font-family: "League Spartan", sans-serif;
+    font-weight: 400;
+  }
+  
+  .hero-title {
+    font-size: 3.75rem;
+    color: #f2e70a;
+    margin-top: 0;
+    margin-bottom: 0.625rem;
+    font-family: "League Spartan", sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.125rem;
+  }
+  
+  .hero-paragraph {
+    font-size: 1.125rem;
+    max-width: 62.5rem; 
+    font-family: "League Spartan", sans-serif;
+    font-weight: 300;
+  }
+  
+  
+  .setor-agropecuario {
+    display: flex;
+    justify-content: flex-start;
+    padding: 5rem 1.25rem 0rem;
+    gap: 2.5rem;
+    max-width: 112.5rem;
+    margin: 0 auto;
+    box-sizing: border-box;
+    position: relative;
+    background-color: #202c1a;
+  }
+  
+  .setor-agropecuario img {
+    width: 21.875rem;
+    height: 21.875rem;
+    object-fit: cover;
+    border-radius: 0.625rem;
+    flex-shrink: 0;
+    transform: translateY(-50%); 
+  }
+  
+  .setor-text {
+    max-width: 28.125rem; 
+    transform: translateY(-35%); 
+  }
+  
+  .setor-title {
+    font-size: 2rem;
+    color: #f2e70a;
+    font-family: "League Spartan", sans-serif;
+    font-weight: 300;
+    margin-bottom: 0.625rem;
+  }
+  
+  .setor-paragraph {
+    font-family: "League Spartan", sans-serif;
+    font-weight: 300;
+    margin-top: 0;
+  }
+  
+  
+  .agro-conecta {
+    text-align: center;
+    padding: 0 1.25rem 3.125rem;
+    max-width: 112.5rem; 
+    margin: -3.125rem auto 0;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+  }
+  
+  .line-divider {
+    width: 62.5rem; 
+    height: 0.0625rem;
+    background-color: #fff; 
+    margin: -10.9375rem auto 0; 
+  }
+  
+  .agro-conecta-title {
+    font-size: 2rem;
+    color: #f2e70a;
+    margin-bottom: 2.5rem;
+    margin-top: 2.5rem; 
+  }
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 12.5rem; 
+    flex-wrap: wrap;
+    line-height: 150%;
+  }
+  
+  .card {
+    border-radius: 0.625rem;
+    width: 25rem; 
+    text-align: left;
+    line-height: 150%;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 0.625rem;
+    margin-bottom: 1.25rem; 
+  }
+  
+  .card-paragraph {
+    font-family: "Sanchez", serif;
+    line-height: 150%;
+  }
+  
+  
+  
+  @media (max-width: 1800px) {
+    .hero header {
+      max-width: 100%; 
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .hero header {
+      padding: 1.25rem;
+      border-bottom: none; 
+    }
+  
+    .logo img {
+      height: 3.75rem; 
+    }
+  
+    nav .menu-toggle {
+      display: block;
+    }
+  
+    nav .menu-links {
+      display: none;
+      position: absolute;
+      top: 5rem; 
+      left: 0;
+      background-color: rgba(0, 0, 0, 0.9);
+      width: 100%;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    nav .menu-links.active {
+      display: flex;
+    }
+  
+    nav .menu-links a {
+      margin: 0.9375rem 0;
+    }
+  
+    .hero-text {
+        padding: 9.375rem 1.25rem 0; 
+    }
+  
+    .setor-agropecuario {
+      flex-direction: column;
+      padding: 2.5rem 1.25rem;
+      margin-top: 0;
+    }
+  
+    .setor-agropecuario img {
+      width: 100%;
+      height: auto;
+      transform: translateY(-20%); 
+    }
+  
+    .setor-text {
+       max-width: 100%;
+       transform: translateY(-20%);
+    }
+  
+    .cards {
+      flex-direction: column;
+      align-items: center;
+      gap: 2.5rem;
+    }
+  
+    .card {
+      width: 90%;
+    }
+  }
